@@ -1,33 +1,31 @@
 # Lagale Live URL Audit
 
-- Started: 2026-11-18 13:05:50 UTC
+- Started: 2026-11-23 03:33:27 UTC
 - Base URL: https://lagale.in/
 - robots.txt HTTP status: 200 ()
 - sitemap.xml HTTP status: 200 ()
-- Sitemap URLs parsed: 1874
-- URLs crawled: 1875 (configured cap: 2500)
-- Successful HTML pages: 1874
-- Internal links recorded: 30701
+- Sitemap URLs parsed: 1881
+- URLs crawled: 1883 (configured cap: 2500)
+- Successful HTML pages: 1883
+- Internal links recorded: 30860
 - robots-disallowed candidates skipped: 0
 
 ## Summary
 
 | Check | Count |
 |---|---:|
-| HTTP errors or request failures | 1 |
+| HTTP errors or request failures | 0 |
 | Redirecting URLs | 0 |
 | Canonical review candidates | 0 |
 | HTML pages without canonical | 1 |
 | HTML pages without title | 0 |
 | HTML pages without H1 | 0 |
-| Successful crawled URLs absent from sitemap | 1 |
+| Successful crawled URLs absent from sitemap | 2 |
 | Sitemap URLs not reached in crawl | 0 |
 
 ## HTTP errors / request failures
 
-| http_status | url | final_url | error |
-|---|---|---|---|
-| 503 | https://lagale.in/en/subject-wise-notes/computer/digital-security-2/ | https://lagale.in/en/subject-wise-notes/computer/digital-security-2/ | HTTP Error 503: Service Unavailable |
+No findings.
 
 ## Redirects
 
@@ -42,6 +40,7 @@ No findings.
 | http_status | url |
 |---|---|
 | 200 | https://lagale.in/my-revision/ |
+| 200 | https://lagale.in/current-affairs/daily-current-affairs/nov-2026/22-nov/ |
 
 ## Sitemap URLs not reached during crawl
 
