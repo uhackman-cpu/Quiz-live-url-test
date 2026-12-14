@@ -1,13 +1,13 @@
 # Lagale Live URL Audit
 
-- Started: 2026-12-07 12:01:36 UTC
+- Started: 2026-12-14 17:56:51 UTC
 - Base URL: https://lagale.in/
 - robots.txt HTTP status: 200 ()
 - sitemap.xml HTTP status: 200 ()
-- Sitemap URLs parsed: 1907
-- URLs crawled: 1916 (configured cap: 2500)
-- Successful HTML pages: 1916
-- Internal links recorded: 61150
+- Sitemap URLs parsed: 2237
+- URLs crawled: 2260 (configured cap: 2500)
+- Successful HTML pages: 2260
+- Internal links recorded: 73041
 - robots-disallowed candidates skipped: 0
 
 ## Summary
@@ -20,7 +20,7 @@
 | HTML pages without canonical | 1 |
 | HTML pages without title | 0 |
 | HTML pages without H1 | 0 |
-| Successful crawled URLs absent from sitemap | 9 |
+| Successful crawled URLs absent from sitemap | 23 |
 | Sitemap URLs not reached in crawl | 0 |
 
 ## HTTP errors / request failures
@@ -43,9 +43,23 @@ No findings.
 | 200 | https://lagale.in/current-affairs/daily-current-affairs/dec-2026/5-dec/ |
 | 200 | https://lagale.in/current-affairs/daily-current-affairs/dec-2026/6-dec/ |
 | 200 | https://lagale.in/current-affairs/daily-current-affairs/dec-2026/7-dec/ |
+| 200 | https://lagale.in/current-affairs/daily-current-affairs/dec-2026/8-dec/ |
+| 200 | https://lagale.in/current-affairs/daily-current-affairs/dec-2026/9-dec/ |
+| 200 | https://lagale.in/current-affairs/daily-current-affairs/dec-2026/10-dec/ |
+| 200 | https://lagale.in/current-affairs/daily-current-affairs/dec-2026/11-dec/ |
+| 200 | https://lagale.in/current-affairs/daily-current-affairs/dec-2026/12-dec/ |
+| 200 | https://lagale.in/current-affairs/daily-current-affairs/dec-2026/13-dec/ |
+| 200 | https://lagale.in/current-affairs/daily-current-affairs/dec-2026/14-dec/ |
 | 200 | https://lagale.in/subject-wise-notes/current-affairs/2026/12/05/ |
 | 200 | https://lagale.in/subject-wise-notes/current-affairs/2026/12/06/ |
 | 200 | https://lagale.in/subject-wise-notes/current-affairs/2026/12/07/ |
+| 200 | https://lagale.in/subject-wise-notes/current-affairs/2026/12/08/ |
+| 200 | https://lagale.in/subject-wise-notes/current-affairs/2026/12/09/ |
+| 200 | https://lagale.in/subject-wise-notes/current-affairs/2026/12/10/ |
+| 200 | https://lagale.in/subject-wise-notes/current-affairs/2026/12/11/ |
+| 200 | https://lagale.in/subject-wise-notes/current-affairs/2026/12/12/ |
+| 200 | https://lagale.in/subject-wise-notes/current-affairs/2026/12/13/ |
+| 200 | https://lagale.in/subject-wise-notes/current-affairs/2026/12/14/ |
 | 200 | https://lagale.in/test-series/uttarakhand-pcs-pre-gs-i/ |
 | 200 | https://lagale.in/test-series/uttarakhand-pcs-pre-gs-i/lower-pcs-pyq-2025/ |
 
